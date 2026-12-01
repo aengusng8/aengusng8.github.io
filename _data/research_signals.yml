@@ -6,6 +6,8 @@
   include: true
   author_name: "Jiaxin Wen"
   author_site: "jiaxin-wen.github.io"
+  # Profile image: https://jiaxin-wen.github.io/images/wolfgang.png
+  author_avatar_url: "/assets/img/avatars/jiaxin-wen.jpg"
   date: "2026-11"
   title: "Bullish on Human Intelligence"
   insight: "Wen argues that human sample efficiency remains valuable where experiments are expensive, and that leading the research process develops judgment that transfers to future problems."
@@ -23,6 +25,8 @@
   include: true
   author_name: "Max Simchowitz"
   author_site: "muchnoise.substack.com"
+  # Profile image from the article's author byline on Substack.
+  author_avatar_url: "/assets/img/avatars/max-simchowitz.jpg"
   date: "2026-11-30"
   title: "Was Robot Learning a Fake Problem?"
   insight: "Simchowitz questions research that treats robot action prediction as the central objective without accounting for progress in general-purpose AI, while acknowledging the value of action data for reliability and performance."
