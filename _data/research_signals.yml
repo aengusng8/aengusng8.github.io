@@ -15,8 +15,25 @@
   primary_url: "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html"
   confidence: "high"
 
-- id: world-modeling-second-pretraining-paradigm
+- id: was-robot-learning-a-fake-problem
   rank: 2
+  section: research_signals
+  source_type: external_blog
+  source_label: "Blog"
+  include: true
+  author_name: "Max Simchowitz"
+  author_site: "muchnoise.substack.com"
+  date: "2026-11-30"
+  title: "Was Robot Learning a Fake Problem?"
+  insight: "Simchowitz questions research that treats robot action prediction as the central objective without accounting for progress in general-purpose AI, while acknowledging the value of action data for reliability and performance."
+  why_selected: "A provocation about choosing robotics research problems around remaining bottlenecks as general-purpose AI improves."
+  display_text: "Simchowitz argues that progress in general-purpose AI should reshape robotics research priorities. Action data remains useful for reliability and performance, but treating action prediction as the entire problem can miss the larger bottlenecks."
+  tags: ["robotics", "research", "general-purpose-ai", "action-prediction"]
+  primary_url: "https://muchnoise.substack.com/p/was-robot-learning-a-fake-problem"
+  confidence: "high"
+
+- id: world-modeling-second-pretraining-paradigm
+  rank: 3
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -34,7 +51,7 @@
   confidence: "high"
 
 - id: vision-as-perception-action-loop
-  rank: 3
+  rank: 4
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -52,7 +69,7 @@
   confidence: "high"
 
 - id: diffusion-video-linear-probe-physics
-  rank: 4
+  rank: 5
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -72,7 +89,7 @@
   confidence: "high"
 
 - id: temporal-video-diffusion-layer-specialization
-  rank: 5
+  rank: 6
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -90,7 +107,7 @@
   confidence: "high"
 
 - id: deep-supervision-for-useful-diffusion-representations
-  rank: 6
+  rank: 7
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -108,7 +125,7 @@
   confidence: "high"
 
 - id: leapalign-diffusion-post-training
-  rank: 7
+  rank: 8
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -126,7 +143,7 @@
   confidence: "high"
 
 - id: against-mandatory-3d-intermediate
-  rank: 8
+  rank: 9
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -145,7 +162,7 @@
   confidence: "high"
 
 - id: latent-manifold-over-action-dim
-  rank: 9
+  rank: 10
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -164,7 +181,7 @@
   confidence: "high"
 
 - id: multimodal-generation-as-structured-code
-  rank: 10
+  rank: 11
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -183,7 +200,7 @@
   confidence: "medium_exact_status_not_verified"
 
 - id: long-context-evals-and-scaling
-  rank: 11
+  rank: 12
   section: research_signals
   source_type: external_x_repost
   include: true
@@ -201,7 +218,7 @@
   confidence: "high"
 
 - id: data-repetition-across-training-scales
-  rank: 12
+  rank: 13
   section: research_signals
   source_type: external_x_repost
   include: true

@@ -1091,6 +1091,7 @@ html.transition *:after {
   position: relative;
   display: flex;
   flex-direction: column;
+  flex: 0 0 auto;
   height: auto;
   min-height: 0;
   overflow: hidden;
